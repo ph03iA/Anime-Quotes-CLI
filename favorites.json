@@ -1,0 +1,28 @@
+{
+  "quotes": [
+    {
+      "content": "However, I do know one guy who whines, cries, and throws tantrums but still manages to save everyone. He's a crazy man who's not afraid of anything. Even though he's been scarred from head to toe, he'll always be there.",
+      "anime": {
+        "id": 254,
+        "name": "Trigun",
+        "altName": "Trigun"
+      },
+      "character": {
+        "id": 2010,
+        "name": "Nicholas D. Wolfwood"
+      }
+    },
+    {
+      "content": "But you know the saying, \"play with fire, and you'll get burned\". I'll make you regret underestimating L...underestimating me.",
+      "anime": {
+        "id": 480,
+        "name": "Death Note",
+        "altName": "Death Note"
+      },
+      "character": {
+        "id": 763,
+        "name": "Light Yagami"
+      }
+    }
+  ]
+}
